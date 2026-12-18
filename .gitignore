@@ -1,0 +1,6 @@
+.DS_Store
+*.ipk
+*.apk
+*.tmp
+*.bak
+__pycache__/
